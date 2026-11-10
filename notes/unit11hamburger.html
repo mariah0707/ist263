@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamburger</title>
+    <!-- 
+    CSS
+    1. large - no hamburger
+    2.small- show hamburger
+    3. larger- no x
+    4. small- show x
+    5. larger the links should be side by side 
+    6. small - the links should be stacked on top of each other
+    Javascript
+    7. when clicked on the hamburger the links should show 
+    8. when clicked on the x the links should hide
+    -->
+
+    <style> 
+    #hamburger{
+        width: 40px;
+    }
+    .firstrow{
+        display: flex;
+        justify-content: space-between;
+    }
+    @media only screen and (min-width: 900px) {
+       #hamburger, #close {
+        display: none;
+       }
+
+    }
+    @media only screen and (max-width: 899px) {
+        a{
+            display: block;
+        }
+    #navitems{
+        display: none;
+    }
+}
+    </style>
+    <script>
+        function showNav(){
+            document.getElementById("navitems").style.display = "block";
+        }
+          function hideNav(){
+            document.getElementById("navitems").style.display = "none";
+        }
+    </script>
+</head>
+<body>
+    <div class="firstrow">
+    <div>
+       <img id="hamburger" src="https://laferger.github.io/ist263/images/hamburger.png" alt="Hamburger icon" onclick="showNav();">  </div>
+    <div id="close" onclick="hideNav();">X</div>   
+    </div>
+    <nav>
+        <a href="">About </a>
+        <a href="">Skills </a>
+        <a href="">Contact </a>
+    </nav>
+
+</body>
+</html>
