@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .row1 { display: flex; }
+        .row1 div { flex: 1; border: 3px solid rgb(155, 148, 148); background-color:  rgb(31, 196, 25); border-radius: 1em; margin: 10px; padding: 10px;}
+        .row2 { display: flex;}
+        .row2 div { flex: 1; border: 3px solid rgb(31, 196, 25); background-color: rgb(155, 243, 143); border-radius: 2em; margin: 10px; padding: 10px;}
+
+ .skip {
+            background-color: #ffa500;
+            padding: 8px;
+            border:2px solid #000000;
+            position: absolute; /* position relative to top left of viewpoint */
+            left: -999px; /* pushes item off screen */
+        }
+
+        .skip:focus {
+            left: 10px;
+        }
+    
+         .h1 {
+  font-family: "Faster One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+    </style>
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+<body>
+<a href="#skip" class="skip-link">Skip to Contact Form</a>
+     <nav class="navigation">
+    <tr>
+        <td><a href="index.html">Home</a> <span class="span1">|</span></td>
+       <td><a href="contact.html">Contact</a> <span class="span2">|</span></td>
+        <td><a href="skills.html">Skills</a><span class="span3">|</span></td>
+    </tr>
+ </nav>
+ <div class="row1">
+<div> 
+<section> 
+<header><h1>Contact</h1></header>
+ <p>Mariah Perry</p>
+ <p>104 Smith Dr, University Hill,NY </p></div>
+ </section>
+
+ <section><header><h2>Contact Information</h2></header>
+ <div><a href="mailto:mperry06@syr.edu" alt="Mariah's Perrys email">Mariah Perry Email</a><br>
+ <a href="www.linkedin.com/in/mariah-perry-maps"alt="Mariah's LinkedIn Profile">  My linkedin Profile <img src="../images/logo-sized.png"></a>
+</div>
+ </div>
+</section>
+
+<section>
+<div class="row2">
+<header><h2>Google Maps</h2></header>
+    <div>
+ <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2916.0528614966533!2d-76.13657892385537!3d43.0403192711378!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d9f39f8dcd9c3b%3A0x76db76d883b8ff0!2sSchine%20Student%20Center!5e0!3m2!1sen!2sus!4v1789056402691!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"  alt="google maps of schine student "></iframe>
+    </div>
+ </section>
+
+ <section>
+<div>
+ <header ><h2 id="skip"> Contact Form</h2></header>
+<form action="https://formspree.io/f/mgavepjo" metod="POST">
+    <label for="fullname"> Full Name: </label>
+        <input type="text" id="fullname" name="fullname"> <br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for ="male">Male</label><br>
+         <label for="Email"> Email: </label> 
+        <textarea id="Email" name="Email"></textarea> <br>
+       
+<input type="submit"   value="Submit button">
+</form>
+</div>
+</div>
+ </section>
+</body>
+</html>
