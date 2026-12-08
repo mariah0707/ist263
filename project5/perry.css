@@ -1,10 +1,24 @@
-h2{color:#066e12;}
+h2{color:#053D7B;}
 nav a:hover{color:#616668;}
-a{color:darkblue}
-p{color:darkblue;}
-h1{color:darkblue;}
+a{color:#053D7B;}
+p{background-color:#053D7B;
+border-radius: 5px;
+padding: 10px;}
+h1{background-color:#053D7B;
+padding: 10px;
+border: 2px solid #053D7B;
+border-radius: 5px;
+}
 h2{font-family:impact;}
 h1{font-size: medium;}
 p{font-family: Georgia;}
-ul{color:darkblue}
-ol{color:darkblue}
+p{ color: #ffffff;}
+ul{color:#ffffff}
+ol{color:#ffffff}
+body{background-color:#afabab}
+h1{.sedgwick-ave-display-regular {
+  font-family: "Sedgwick Ave Display", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+}
