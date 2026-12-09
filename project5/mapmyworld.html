@@ -6,12 +6,40 @@
     <title>m.a.pmyworld</title>
     <link rel="stylesheet"  href="perry.css">
 <header>
-<h1> Mariah Perry</h1>  <img src="../project/images/maps.sized.png"
+<h1> Mariah Perry</h1>  <img src="../project/images/maps.sized.png" class="logo" alt="Logo">
 </header>
 <style>
  .aboutme{text-align: center;}
  .Countries {display:flex;}
  .states {display:flex;}
+ 
+
+p {
+  font-family: "Boogaloo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  font-family: "Sedgwick Ave Display", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.logo {
+  float: left;
+  margin-right: 15px; /* space between the logo and the text */
+}
+
+.state-columns {
+  display: flex;
+  justify-content: space-between; /* left, middle, right */
+  padding: 0 40px;                /* keeps the outer columns off the screen edge */
+}
+
+.column ul {
+  margin: 0;
+}
 </style>
 </head>
 <body>
@@ -53,47 +81,58 @@
 
 
 
-<div class="states"><h2> <strong> States </strong> </h2></div>
+<div class="states"><h2><strong>States</strong></h2></div>
 
+<div class="state-columns">
 
- <ul> 
-    <li>Alabama </li>
-    <li>California </li>
-    <li>Colorado </li>
-    <li>Connecticut </li>
-    <li> Delware </li>
-    <li> Florida </li>
-    <li>Georgia </li>
-    <li>Idaho </li>
-    <li>Illinois </li>
-    <li>Iowa </li>
-    <li>Louisiana</li>
-    <li> Maryland </li>
-    <li>Massachusetts </li>
-    <li> Michigan </li>
-    <li> Mineesota </li>
-    <li> Montana </li>
-    <li>Nebraska</li>
-    <li>Nevada </li>
-    <li>New Jersey </li>
-    <li>New York </li>
-    <li>North Carolina</li>
-    <li> North Dakota</li>
-    <li> Ohio </li>
-    <li>Pennsylvania </li>
-    <li>South Carolina </li>
-    <li>South Dakota </li>
-    <li>Tennessee</li>
-    <li>Texas</li>
-    <li>Utah</li>
-    <li>Virginia</li>
-    <li> West Virginia</li>
-    <li>Wisconsin</li>
-    <li>Wyoming </li>
- </ul>
+  <div class="column">
+    <ul>
+      <li>Alabama</li>
+      <li>California</li>
+      <li>Colorado</li>
+      <li>Connecticut</li>
+      <li>Delaware</li>
+      <li>Florida</li>
+      <li>Georgia</li>
+      <li>Idaho</li>
+      <li>Illinois</li>
+      <li>Iowa</li>
+      <li>Louisiana</li>
+    </ul>
+  </div>
 
+  <div class="column">
+    <ul>
+      <li>Maryland</li>
+      <li>Massachusetts</li>
+      <li>Michigan</li>
+      <li>Minnesota</li>
+      <li>Montana</li>
+      <li>Nebraska</li>
+      <li>Nevada</li>
+      <li>New Jersey</li>
+      <li>New York</li>
+      <li>North Carolina</li>
+      <li>North Dakota</li>
+    </ul>
+  </div>
 
+  <div class="column">
+    <ul>
+      <li>Ohio</li>
+      <li>Pennsylvania</li>
+      <li>South Carolina</li>
+      <li>South Dakota</li>
+      <li>Tennessee</li>
+      <li>Texas</li>
+      <li>Utah</li>
+      <li>Virginia</li>
+      <li>West Virginia</li>
+      <li>Wisconsin</li>
+      <li>Wyoming</li>
+    </ul>
+  </div>
 
-
+</div>
 </body>
 </html>
