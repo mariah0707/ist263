@@ -27,7 +27,7 @@ h1 {
 }
 
 .logo {
-  float: left;
+  float: right;
   margin-right: 15px; /* space between the logo and the text */
 }
 
@@ -35,6 +35,7 @@ h1 {
   display: flex;
   justify-content: space-between; /* left, middle, right */
   padding: 0 40px;                /* keeps the outer columns off the screen edge */
+  border-radius: 20px;
 }
 
 .column ul {
@@ -51,25 +52,32 @@ h1 {
 <h2 class="aboutme"> About </h2>
 <p> My name is Mariah, and one of my favorite hobbies is traveling. I have valued this hobby for some time now, as I blame my parents for putting me in a car and driving all the way down to Florida. I’ve enjoyed simple road trips from New Jersey and back to bigger trips to fly to Italy for the summer.  Am I classified as a travel blogger? Not yet, as I know I haven’t traveled even a quarter of the world, but I love it so, let me take you on my journey.</p>
 
-<h2><strong> Countries</strong></h2>
-<div class="Countries">
-    <ul>
-    <li> United States</li>
-    <li> Canada  </li>
-    <li> Mexico </li>
-    <li> Panama </li>
-    <li>Costa Rica  </li>
-    <li> Jamaica </li>
-    <li>Puerto Rico  </li>
-    <li> Haiti</li>
-    <li> St. Martin </li>
-    <li> Bermuda </li>
-    <li> Bahamas </li>
-    <li>Switzerland </li>
-    <li>Turkey  </li>
-    <li> Greece </li>
-    <li> Italy </li>
-</ul>
+<h2><strong>Countries</strong></h2>
+<div class="countries">
+  <div class="column">
+    <div class="caption">North America</div>
+    <div class="country">United States</div>
+    <div class="country">Canada</div>
+    <div class="country">Mexico</div>
+    <div class="country">Panama</div>
+    <div class="country">Costa Rica</div>
+  </div>
+  <div class="column">
+    <div class="caption">Islands</div>
+    <div class="country">Bahamas</div>
+    <div class="country">Bermuda</div>
+    <div class="country">Haiti</div>
+    <div class="country">Jamaica</div>
+    <div class="country">Puerto Rico</div>
+    <div class="country">St. Martin</div>
+  </div>
+  <div class="column">
+    <div class="caption">European</div>
+    <div class="country">Greece</div>
+    <div class="country">Italy</div>
+    <div class="country">Switzerland</div>
+    <div class="country">Turkey</div>
+  </div>
 </div>
 
 <h2><strong> Pictures </strong></h2>
