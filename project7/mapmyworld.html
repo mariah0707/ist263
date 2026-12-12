@@ -24,7 +24,7 @@
 .state-columns {
   display: flex;
   justify-content: space-between; /* left, middle, right */
-  padding: 20px;                /* keeps the outer columns off the screen edge */
+  padding: 10px;                /* keeps the outer columns off the screen edge */
   border-radius: 20px;
 }
 
@@ -38,17 +38,24 @@
   padding: 1em; 
 
 }
-.countries{
-  display: flex;
-  justify-content: space-between;
-  padding: 20px;
-  border-radius:10px;
-}
-.column{
-  margin:0; 
-}
+ .countries {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius:20px;
+  }
+  .column {
+    flex: 1;
+    text-align: center;
+  }
+  .caption {
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+  }
 
-.h2 {
+h2 {
   font-family: "Boogaloo", sans-serif;
   font-weight: 400;
   font-style: normal;
