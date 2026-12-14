@@ -89,6 +89,24 @@ grid-template-columns: repeat(2, minmax(0, 1fr));
  "cape     cape";
  }
   }
+style>
+  .photo-row {
+    display: flex;
+    justify-content: space-between;  /* left, middle, right */
+    align-items: flex-start;         /* lines up the tops */
+    gap: 16px;
+  }
+  .photo {
+    width: 150px;
+    text-align: center;
+  }
+  .photo figure {
+    margin: 0;                       /* removes the default indent */
+  }
+  .photo img {
+    width: 100%;
+  }
+
 </style>
 </head>
 <body>
@@ -212,20 +230,30 @@ grid-template-columns: repeat(2, minmax(0, 1fr));
   </div>
 </div>
 
+<div class="photo-row">
+
+<div class="photo">
 <figure>
-<img src="../project/images/mj.sized.jpg" width="150">
+<img src="../project/images/mj.sized.jpg" alt="Michael Jackson movie premiere" width="150">
 <figcaption>Michael Jackson Movie Premiere in Hollywood at the Chinese Movie Theater</figcaption>
 </figure>
+  </div>
 
+<div class="photo">
 <figure>
-<img src="../project/images/dallas.sized.jpg"width="150">
+<img src="../project/images/dallas.sized.jpg" alt="Women's college basketball championships" width="150">
 <figcaption>2023 Women's College Basketball Championships</figcaption>
 </figure>
+  </div>
 
-<figure>
-<img src="../project/images/myrtle.sized.jpg" width="150">
-<figcaption> Myrtle Beach, SC boardwalk in 2023 for my 18th birthday </figcaption>
-</figure>
+  <div class="photo">
+  <figure>
+  <img src="../project/images/myrtle.sized.jpg" alt="Myrtle Beach boardwalk" width="150">
+  <figcaption>Myrtle Beach, SC boardwalk in 2023 for my 18th birthday</figcaption>
+  </figure>
+  </div>
+
+</div>
 
 </body>
 </html>
