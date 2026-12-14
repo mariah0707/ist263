@@ -45,11 +45,61 @@ padding: 10px;
  justify-content: space-between;
  padding: 1em;
 }
+
+:root { color-scheme: light; --page: #eef1f0; --tile: #cfd8d5; --label: #2f3d3a; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --page: #151a19; --tile: #2b3532; --label: #d5dfdc; }
+  }
+  body { margin: 0; background: var(--page); font-family: system-ui, sans-serif; }
+  
+  .bento {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: clamp(140px, 22vw, 230px);
+    grid-template-areas:
+      "canada canada rushmore rushmore"
+      "canada canada disney   chicago"
+      "cape   cape   disney   chicago";
+    gap: 12px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px;
+  }
+  .bento img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    border-radius: 16px;
+    background: var(--tile);   /* shows if an image doesn't load */
+    color: var(--label);
+  }
+
+  /* Numbered in the order the images appear below */
+  .bento img:nth-child(1) { grid-area: canada; }
+  .bento img:nth-child(2) { grid-area: disney; }
+  .bento img:nth-child(3) { grid-area: cape; }
+  .bento img:nth-child(4) { grid-area: rushmore; }
+  .bento img:nth-child(5) { grid-area: chicago; }
+
+  @media (max-width: 640px) {
+    .bento {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+ grid-template-areas:
+ "canada   canada"
+ "canada   canada"
+  "rushmore rushmore"
+ "disney   chicago"
+ "disney   chicago"
+ "cape     cape";
+ }
+  }
 </style>
 </head>
 <body>
  <header>
- <h1 style="text-align: center;"> MY WORLD</h1>
+ <h1 style="text-align: center;"> MAP MY WORLD</h1>
  <img src="../project/images/maps.sized.png" class="logo" alt="Logo">
  </header>
 
